@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-03-06",
+  "update_frequency": "merge_only_when_validated",
+  "risk_management": {
+    "max_loss_per_trade": 0.08,
+    "max_position_single_stock": 0.40,
+    "max_total_positions": 10,
+    "never_chase_high": true,
+    "always_stop_loss": true
+  },
+  "position_management": {
+    "position_sizing_method": "fixed_fractional",
+    "base_position_pct": 0.10,
+    "add_position_on_dip": true,
+    "add_position_max_times": 2,
+    "pyramiding_allowed": false
+  },
+  "stock_selection": {
+    "min_market_cap": 50,
+    "min_daily_volume": 10000000,
+    "exclude_st": true,
+    "exclude_new_stocks": true,
+    "min_score_threshold": 50,
+    "require_positive_momentum": true
+  },
+  "stop_loss_mechanism": {
+    "stop_loss_type": "percentage",
+    "stop_loss_pct": -0.08,
+    "take_profit_type": "percentage",
+    "take_profit_pct": 0.15,
+    "trailing_stop_enabled": true,
+    "trailing_stop_pct": 0.05,
+    "time_stop_days": 60
+  },
+  "market_state": {
+    "market_regimes": ["bull", "bear", "sideways"],
+    "bull_threshold": 0.20,
+    "bear_threshold": -0.20,
+    "position_adjustment": {
+      "bull": 1.0,
+      "bear": 0.3,
+      "sideways": 0.6
+    }
+  },
+  "validation_criteria": {
+    "win_rate_improvement": 0.05,
+    "drawdown_reduction": 0.03,
+    "sharpe_improvement": 0.1,
+    "out_of_sample_test": true,
+    "min_duration_days": 30
+  }
+}

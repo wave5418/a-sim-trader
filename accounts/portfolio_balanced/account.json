@@ -1,0 +1,49 @@
+{
+  "account_id": "portfolio_balanced",
+  "name": "仓位 2-平衡型",
+  "initial_capital": 200000,
+  "positions": {
+    "300088": {
+      "quantity": 2900,
+      "avg_price": 6.741724137931034,
+      "total_cost": 19551.0
+    },
+    "601975": {
+      "quantity": 4300,
+      "avg_price": 4.571162790697675,
+      "total_cost": 19656.0
+    },
+    "300020": {
+      "quantity": 4200,
+      "avg_price": 4.681190476190476,
+      "total_cost": 19661.0
+    },
+    "300070": {
+      "quantity": 4900,
+      "avg_price": 4.0810204081632655,
+      "total_cost": 19997.0
+    },
+    "300034": {
+      "quantity": 900,
+      "avg_price": 21.615555555555556,
+      "total_cost": 19454.0
+    },
+    "300118": {
+      "quantity": 1000,
+      "avg_price": 18.825,
+      "total_cost": 18825.0
+    },
+    "300059": {
+      "quantity": 900,
+      "avg_price": 21.095555555555556,
+      "total_cost": 18986.0
+    },
+    "601318": {
+      "quantity": 300,
+      "avg_price": 62.31666666666667,
+      "total_cost": 18695.0
+    }
+  },
+  "cash": 45175.0,
+  "description": "平衡型配置，主力投资账户"
+}

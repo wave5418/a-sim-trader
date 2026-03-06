@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 账户数据（隐私）
+accounts/*/account.json
+accounts/*/config.json
+accounts/*/positions.json
+accounts/*/trades.json
+
+# 备份数据
+accounts_backup_*/
+
+# 缓存
+cache/
+history_data/
+
+# 日志（可选上传）
+logs/*.md
+logs/*.log
+daily_metrics/
+
+# 优化结果
+optimization_results/
+
+# 回测结果
+backtest_result.json
+*.json
+
+# 临时文件
+*.tmp
+*.bak
+
+# 系统文件
+.DS_Store
+Thumbs.db

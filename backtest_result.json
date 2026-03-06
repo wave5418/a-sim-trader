@@ -1,0 +1,80 @@
+{
+  "start_date": "2026-02-04",
+  "end_date": "2026-03-06",
+  "initial_capital": 10000,
+  "final_capital": 10000,
+  "total_return": 0,
+  "total_return_pct": 0.0,
+  "annual_return_pct": 0.0,
+  "max_drawdown_pct": 0,
+  "sharpe_ratio": 0,
+  "win_rate": 0,
+  "total_trades": 0,
+  "winning_trades": 0,
+  "losing_trades": 0,
+  "avg_profit": 0,
+  "avg_loss": 0,
+  "trades": [],
+  "daily_values": [
+    {
+      "date": "2026-02-20",
+      "value": 10000,
+      "cash": 10000,
+      "positions": {}
+    },
+    {
+      "date": "2026-02-23",
+      "value": 10000,
+      "cash": 10000,
+      "positions": {}
+    },
+    {
+      "date": "2026-02-24",
+      "value": 10000,
+      "cash": 10000,
+      "positions": {}
+    },
+    {
+      "date": "2026-02-25",
+      "value": 10000,
+      "cash": 10000,
+      "positions": {}
+    },
+    {
+      "date": "2026-02-26",
+      "value": 10000,
+      "cash": 10000,
+      "positions": {}
+    },
+    {
+      "date": "2026-02-27",
+      "value": 10000,
+      "cash": 10000,
+      "positions": {}
+    },
+    {
+      "date": "2026-03-02",
+      "value": 10000,
+      "cash": 10000,
+      "positions": {}
+    },
+    {
+      "date": "2026-03-03",
+      "value": 10000,
+      "cash": 10000,
+      "positions": {}
+    },
+    {
+      "date": "2026-03-04",
+      "value": 10000,
+      "cash": 10000,
+      "positions": {}
+    },
+    {
+      "date": "2026-03-05",
+      "value": 10000,
+      "cash": 10000,
+      "positions": {}
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "002230": {
+    "quantity": 100,
+    "avg_price": 52.36,
+    "total_cost": 5241
+  },
+  "600009": {
+    "quantity": 100,
+    "avg_price": 29.45,
+    "total_cost": 2950
+  },
+  "300088": {
+    "quantity": 100,
+    "avg_price": 6.79,
+    "total_cost": 679.0
+  }
+}

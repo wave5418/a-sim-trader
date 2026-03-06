@@ -1,0 +1,46 @@
+[
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300088",
+    "type": "buy",
+    "price": 6.74,
+    "quantity": 200,
+    "amount": 1348.0,
+    "commission": 5,
+    "total": 1353.0,
+    "comment": "建仓-conservative-长信科技"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "601975",
+    "type": "buy",
+    "price": 4.57,
+    "quantity": 300,
+    "amount": 1371.0,
+    "commission": 5,
+    "total": 1376.0,
+    "comment": "建仓-conservative-招商南油"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300020",
+    "type": "buy",
+    "price": 4.68,
+    "quantity": 300,
+    "amount": 1404.0,
+    "commission": 5,
+    "total": 1409.0,
+    "comment": "建仓-conservative-银江技术"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300070",
+    "type": "buy",
+    "price": 4.08,
+    "quantity": 300,
+    "amount": 1224.0,
+    "commission": 5,
+    "total": 1229.0,
+    "comment": "建仓-conservative-碧水源"
+  }
+]

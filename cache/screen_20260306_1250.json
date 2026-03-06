@@ -1,0 +1,362 @@
+[
+  {
+    "rank": 1,
+    "code": "300088",
+    "name": "长信科技",
+    "price": 6.74,
+    "value_score": 66.0,
+    "technical_score": 80.0,
+    "total_score": 58.4,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 7.08,
+    "stop_price": 6.4,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 2,
+    "code": "601975",
+    "name": "招商南油",
+    "price": 4.54,
+    "value_score": 66.0,
+    "technical_score": 77.0,
+    "total_score": 57.2,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 4.77,
+    "stop_price": 4.31,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 3,
+    "code": "300020",
+    "name": "银江技术",
+    "price": 4.68,
+    "value_score": 66.0,
+    "technical_score": 77.0,
+    "total_score": 57.2,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 4.91,
+    "stop_price": 4.45,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 4,
+    "code": "300070",
+    "name": "碧水源",
+    "price": 4.08,
+    "value_score": 66.0,
+    "technical_score": 77.0,
+    "total_score": 57.2,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 4.28,
+    "stop_price": 3.88,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 5,
+    "code": "300034",
+    "name": "钢研高纳",
+    "price": 21.61,
+    "value_score": 66.0,
+    "technical_score": 75.0,
+    "total_score": 56.4,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 22.69,
+    "stop_price": 20.53,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 6,
+    "code": "300118",
+    "name": "东方日升",
+    "price": 18.82,
+    "value_score": 66.0,
+    "technical_score": 75.0,
+    "total_score": 56.4,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 19.76,
+    "stop_price": 17.88,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 7,
+    "code": "000001",
+    "name": "平安银行",
+    "price": 4118.68,
+    "value_score": 66.0,
+    "technical_score": 70.0,
+    "total_score": 54.4,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 4324.61,
+    "stop_price": 3912.75,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 8,
+    "code": "000002",
+    "name": "万科 A",
+    "price": 4318.86,
+    "value_score": 66.0,
+    "technical_score": 70.0,
+    "total_score": 54.4,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 4534.8,
+    "stop_price": 4102.92,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 9,
+    "code": "300001",
+    "name": "特锐德",
+    "price": 31.02,
+    "value_score": 66.0,
+    "technical_score": 70.0,
+    "total_score": 54.4,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 32.57,
+    "stop_price": 29.47,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 10,
+    "code": "300012",
+    "name": "华测检测",
+    "price": 15.6,
+    "value_score": 66.0,
+    "technical_score": 70.0,
+    "total_score": 54.4,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 16.38,
+    "stop_price": 14.82,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 11,
+    "code": "300136",
+    "name": "信维通信",
+    "price": 69.92,
+    "value_score": 66.0,
+    "technical_score": 70.0,
+    "total_score": 54.4,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 73.42,
+    "stop_price": 66.42,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 12,
+    "code": "300041",
+    "name": "回天新材",
+    "price": 11.9,
+    "value_score": 66.0,
+    "technical_score": 65.0,
+    "total_score": 52.4,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 12.5,
+    "stop_price": 11.3,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 13,
+    "code": "300059",
+    "name": "东方财富",
+    "price": 21.09,
+    "value_score": 66.0,
+    "technical_score": 65.0,
+    "total_score": 52.4,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 22.14,
+    "stop_price": 20.04,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 14,
+    "code": "300113",
+    "name": "顺网科技",
+    "price": 24.54,
+    "value_score": 66.0,
+    "technical_score": 65.0,
+    "total_score": 52.4,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 25.77,
+    "stop_price": 23.31,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 15,
+    "code": "300122",
+    "name": "智飞生物",
+    "price": 15.69,
+    "value_score": 66.0,
+    "technical_score": 65.0,
+    "total_score": 52.4,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 16.47,
+    "stop_price": 14.91,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 16,
+    "code": "300146",
+    "name": "汤臣倍健",
+    "price": 11.35,
+    "value_score": 66.0,
+    "technical_score": 65.0,
+    "total_score": 52.4,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 11.92,
+    "stop_price": 10.78,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 17,
+    "code": "601318",
+    "name": "中国平安",
+    "price": 62.17,
+    "value_score": 80.0,
+    "technical_score": 50.0,
+    "total_score": 52.0,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 65.28,
+    "stop_price": 59.06,
+    "reasons": [
+      "PE 极低 (8.2)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 18,
+    "code": "600009",
+    "name": "上海机场",
+    "price": 29.45,
+    "value_score": 80.0,
+    "technical_score": 50.0,
+    "total_score": 52.0,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 30.92,
+    "stop_price": 27.98,
+    "reasons": [
+      "PE 极低 (7.6)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 19,
+    "code": "601318",
+    "name": "中国平安",
+    "price": 62.17,
+    "value_score": 80.0,
+    "technical_score": 50.0,
+    "total_score": 52.0,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 65.28,
+    "stop_price": 59.06,
+    "reasons": [
+      "PE 极低 (8.2)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  },
+  {
+    "rank": 20,
+    "code": "300124",
+    "name": "汇川技术",
+    "price": 70.39,
+    "value_score": 66.0,
+    "technical_score": 62.0,
+    "total_score": 51.2,
+    "signal": "hold",
+    "confidence": 0.5,
+    "target_price": 73.91,
+    "stop_price": 66.87,
+    "reasons": [
+      "PE 合理 (15.0)",
+      "ROE 良好 (15.0%)",
+      "利润增长 10.0%"
+    ]
+  }
+]

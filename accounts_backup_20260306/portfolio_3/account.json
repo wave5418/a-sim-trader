@@ -1,0 +1,59 @@
+{
+  "account_id": "portfolio_3",
+  "name": "仓位3-200万资金",
+  "initial_capital": 2000000,
+  "positions": {
+    "300088": {
+      "quantity": 29600,
+      "avg_price": 6.7416849999999995,
+      "total_cost": 199553.876
+    },
+    "601975": {
+      "quantity": 43600,
+      "avg_price": 4.581145,
+      "total_cost": 199737.922
+    },
+    "300020": {
+      "quantity": 42700,
+      "avg_price": 4.68117,
+      "total_cost": 199885.959
+    },
+    "300070": {
+      "quantity": 49000,
+      "avg_price": 4.0810200000000005,
+      "total_cost": 199969.98
+    },
+    "300034": {
+      "quantity": 9200,
+      "avg_price": 21.615402500000002,
+      "total_cost": 198861.703
+    },
+    "300118": {
+      "quantity": 10600,
+      "avg_price": 18.824704999999998,
+      "total_cost": 199541.873
+    },
+    "300059": {
+      "quantity": 9400,
+      "avg_price": 21.0952725,
+      "total_cost": 198295.5615
+    },
+    "601318": {
+      "quantity": 3200,
+      "avg_price": 62.2855675,
+      "total_cost": 199313.816
+    },
+    "600009": {
+      "quantity": 6700,
+      "avg_price": 29.4773675,
+      "total_cost": 197498.36225
+    },
+    "300124": {
+      "quantity": 2800,
+      "avg_price": 70.4075975,
+      "total_cost": 197141.273
+    }
+  },
+  "cash": 10199.674250000098,
+  "description": "200万初始资金，空仓起步"
+}

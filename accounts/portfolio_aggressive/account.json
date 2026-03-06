@@ -1,0 +1,59 @@
+{
+  "account_id": "portfolio_aggressive",
+  "name": "仓位 3-进取型",
+  "initial_capital": 2000000,
+  "positions": {
+    "300088": {
+      "quantity": 28100,
+      "avg_price": 6.7416849999999995,
+      "total_cost": 189441.3485
+    },
+    "601975": {
+      "quantity": 41500,
+      "avg_price": 4.5711425000000006,
+      "total_cost": 189702.41375
+    },
+    "300020": {
+      "quantity": 40500,
+      "avg_price": 4.68117,
+      "total_cost": 189587.385
+    },
+    "300070": {
+      "quantity": 46500,
+      "avg_price": 4.08102,
+      "total_cost": 189767.43
+    },
+    "300034": {
+      "quantity": 8700,
+      "avg_price": 21.6154025,
+      "total_cost": 188054.00175
+    },
+    "300118": {
+      "quantity": 10000,
+      "avg_price": 18.824704999999998,
+      "total_cost": 188247.05
+    },
+    "300059": {
+      "quantity": 9000,
+      "avg_price": 21.0952725,
+      "total_cost": 189857.4525
+    },
+    "601318": {
+      "quantity": 3000,
+      "avg_price": 62.315575,
+      "total_cost": 186946.725
+    },
+    "600009": {
+      "quantity": 6400,
+      "avg_price": 29.467365,
+      "total_cost": 188591.136
+    },
+    "300124": {
+      "quantity": 2600,
+      "avg_price": 70.4075975,
+      "total_cost": 183059.7535
+    }
+  },
+  "cash": 116745.30399999983,
+  "description": "进取型配置，追求高收益"
+}

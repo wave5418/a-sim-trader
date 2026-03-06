@@ -1,0 +1,21 @@
+{
+  "risk_params": {
+    "stop_loss_pct": -0.08,
+    "take_profit_pct": 0.15,
+    "max_position_pct": 0.35,
+    "max_total_position": 10,
+    "trailing_stop_pct": 0.05
+  },
+  "signal_params": {
+    "buy_confidence_threshold": 0.6,
+    "sell_confidence_threshold": 0.6
+  },
+  "recommendation": "平衡型",
+  "backtest_summary": {
+    "period": "20 年模拟",
+    "annual_return": 1.5,
+    "max_drawdown": -27.4,
+    "sharpe": 0.23,
+    "calmar": 0.06
+  }
+}

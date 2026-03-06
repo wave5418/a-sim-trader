@@ -1,0 +1,90 @@
+[
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300088",
+    "type": "buy",
+    "price": 6.74,
+    "quantity": 2900,
+    "amount": 19546.0,
+    "commission": 5,
+    "total": 19551.0,
+    "comment": "建仓-balanced-长信科技"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "601975",
+    "type": "buy",
+    "price": 4.57,
+    "quantity": 4300,
+    "amount": 19651.0,
+    "commission": 5,
+    "total": 19656.0,
+    "comment": "建仓-balanced-招商南油"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300020",
+    "type": "buy",
+    "price": 4.68,
+    "quantity": 4200,
+    "amount": 19656.0,
+    "commission": 5,
+    "total": 19661.0,
+    "comment": "建仓-balanced-银江技术"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300070",
+    "type": "buy",
+    "price": 4.08,
+    "quantity": 4900,
+    "amount": 19992.0,
+    "commission": 5,
+    "total": 19997.0,
+    "comment": "建仓-balanced-碧水源"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300034",
+    "type": "buy",
+    "price": 21.61,
+    "quantity": 900,
+    "amount": 19449.0,
+    "commission": 5,
+    "total": 19454.0,
+    "comment": "建仓-balanced-钢研高纳"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300118",
+    "type": "buy",
+    "price": 18.82,
+    "quantity": 1000,
+    "amount": 18820.0,
+    "commission": 5,
+    "total": 18825.0,
+    "comment": "建仓-balanced-东方日升"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300059",
+    "type": "buy",
+    "price": 21.09,
+    "quantity": 900,
+    "amount": 18981.0,
+    "commission": 5,
+    "total": 18986.0,
+    "comment": "建仓-balanced-东方财富"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "601318",
+    "type": "buy",
+    "price": 62.3,
+    "quantity": 300,
+    "amount": 18690.0,
+    "commission": 5,
+    "total": 18695.0,
+    "comment": "建仓-balanced-中国平安"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "300088",
+    "type": "buy",
+    "price": 6.74,
+    "quantity": 2900,
+    "amount": 19546.0,
+    "commission": 5,
+    "total": 19551.0,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "601975",
+    "type": "buy",
+    "price": 4.58,
+    "quantity": 4300,
+    "amount": 19694.0,
+    "commission": 5,
+    "total": 19699.0,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "300020",
+    "type": "buy",
+    "price": 4.68,
+    "quantity": 4200,
+    "amount": 19656.0,
+    "commission": 5,
+    "total": 19661.0,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "300070",
+    "type": "buy",
+    "price": 4.08,
+    "quantity": 4900,
+    "amount": 19992.0,
+    "commission": 5,
+    "total": 19997.0,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "300034",
+    "type": "buy",
+    "price": 21.61,
+    "quantity": 900,
+    "amount": 19449.0,
+    "commission": 5,
+    "total": 19454.0,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "300118",
+    "type": "buy",
+    "price": 18.82,
+    "quantity": 1000,
+    "amount": 18820.0,
+    "commission": 5,
+    "total": 18825.0,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "300059",
+    "type": "buy",
+    "price": 21.09,
+    "quantity": 900,
+    "amount": 18981.0,
+    "commission": 5,
+    "total": 18986.0,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "601318",
+    "type": "buy",
+    "price": 62.27,
+    "quantity": 300,
+    "amount": 18681.0,
+    "commission": 5,
+    "total": 18686.0,
+    "comment": "建仓-Top20"
+  }
+]

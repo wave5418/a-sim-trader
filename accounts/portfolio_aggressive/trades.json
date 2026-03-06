@@ -1,0 +1,112 @@
+[
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300088",
+    "type": "buy",
+    "price": 6.74,
+    "quantity": 28100,
+    "amount": 189394.0,
+    "commission": 47.3485,
+    "total": 189441.3485,
+    "comment": "建仓-aggressive-长信科技"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "601975",
+    "type": "buy",
+    "price": 4.57,
+    "quantity": 41500,
+    "amount": 189655.0,
+    "commission": 47.41375,
+    "total": 189702.41375,
+    "comment": "建仓-aggressive-招商南油"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300020",
+    "type": "buy",
+    "price": 4.68,
+    "quantity": 40500,
+    "amount": 189540.0,
+    "commission": 47.385,
+    "total": 189587.385,
+    "comment": "建仓-aggressive-银江技术"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300070",
+    "type": "buy",
+    "price": 4.08,
+    "quantity": 46500,
+    "amount": 189720.0,
+    "commission": 47.43,
+    "total": 189767.43,
+    "comment": "建仓-aggressive-碧水源"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300034",
+    "type": "buy",
+    "price": 21.61,
+    "quantity": 8700,
+    "amount": 188007.0,
+    "commission": 47.00175,
+    "total": 188054.00175,
+    "comment": "建仓-aggressive-钢研高纳"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300118",
+    "type": "buy",
+    "price": 18.82,
+    "quantity": 10000,
+    "amount": 188200.0,
+    "commission": 47.050000000000004,
+    "total": 188247.05,
+    "comment": "建仓-aggressive-东方日升"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300059",
+    "type": "buy",
+    "price": 21.09,
+    "quantity": 9000,
+    "amount": 189810.0,
+    "commission": 47.4525,
+    "total": 189857.4525,
+    "comment": "建仓-aggressive-东方财富"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "601318",
+    "type": "buy",
+    "price": 62.3,
+    "quantity": 3000,
+    "amount": 186900.0,
+    "commission": 46.725,
+    "total": 186946.725,
+    "comment": "建仓-aggressive-中国平安"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "600009",
+    "type": "buy",
+    "price": 29.46,
+    "quantity": 6400,
+    "amount": 188544.0,
+    "commission": 47.136,
+    "total": 188591.136,
+    "comment": "建仓-aggressive-上海机场"
+  },
+  {
+    "time": "2026-03-06 13:18:45",
+    "symbol": "300124",
+    "type": "buy",
+    "price": 70.39,
+    "quantity": 2600,
+    "amount": 183014.0,
+    "commission": 45.7535,
+    "total": 183059.7535,
+    "comment": "建仓-aggressive-汇川技术"
+  }
+]

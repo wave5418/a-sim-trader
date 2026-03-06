@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "generated_date": "2026-03-06",
+  "valid_until": "2026-03-07",
+  "status": "active",
+  "market_state": {
+    "market_regime": "sideways",
+    "market_trend": "neutral",
+    "volatility_level": "medium",
+    "sentiment": "optimistic",
+    "last_update": "2026-03-06 13:17"
+  },
+  "position_adjustment": {
+    "current_position_target": 0.6,
+    "aggressive_stocks_pct": 0.4,
+    "defensive_stocks_pct": 0.6,
+    "cash_reserve_min": 0.4,
+    "cash_reserve_max": 0.6000000000000001
+  },
+  "signal_adjustment": {
+    "buy_confidence_threshold": 0.65,
+    "sell_confidence_threshold": 0.55,
+    "signal_weight_value": 0.4,
+    "signal_weight_technical": 0.4,
+    "signal_weight_sentiment": 0.2
+  },
+  "stop_loss_adjustment": {
+    "stop_loss_pct": -0.07,
+    "take_profit_pct": 0.12,
+    "trailing_stop_pct": 0.05
+  },
+  "sector_rotation": {
+    "overweight_sectors": [
+      {
+        "sector": "金融",
+        "weight": 0.25,
+        "reason": "sideways市偏好"
+      },
+      {
+        "sector": "消费",
+        "weight": 0.25,
+        "reason": "sideways市偏好"
+      }
+    ],
+    "underweight_sectors": [
+      {
+        "sector": "周期",
+        "weight": 0.1,
+        "reason": "sideways市回避"
+      }
+    ]
+  }
+}

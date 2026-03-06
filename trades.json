@@ -1,0 +1,15 @@
+[
+  {
+    "time": "2026-03-06 11:50:08",
+    "symbol": "600028",
+    "type": "sell",
+    "price": 6.75,
+    "quantity": 200,
+    "amount": 1350.0,
+    "commission": 5,
+    "stamp_duty": 0.675,
+    "total": 1344.325,
+    "profit": -5.675,
+    "comment": "morning盘卖出"
+  }
+]

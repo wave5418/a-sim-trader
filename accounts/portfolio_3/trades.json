@@ -1,0 +1,112 @@
+[
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "300088",
+    "type": "buy",
+    "price": 6.74,
+    "quantity": 29600,
+    "amount": 199504.0,
+    "commission": 49.876,
+    "total": 199553.876,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "601975",
+    "type": "buy",
+    "price": 4.58,
+    "quantity": 43600,
+    "amount": 199688.0,
+    "commission": 49.922000000000004,
+    "total": 199737.922,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "300020",
+    "type": "buy",
+    "price": 4.68,
+    "quantity": 42700,
+    "amount": 199836.0,
+    "commission": 49.959,
+    "total": 199885.959,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "300070",
+    "type": "buy",
+    "price": 4.08,
+    "quantity": 49000,
+    "amount": 199920.0,
+    "commission": 49.980000000000004,
+    "total": 199969.98,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "300034",
+    "type": "buy",
+    "price": 21.61,
+    "quantity": 9200,
+    "amount": 198812.0,
+    "commission": 49.703,
+    "total": 198861.703,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "300118",
+    "type": "buy",
+    "price": 18.82,
+    "quantity": 10600,
+    "amount": 199492.0,
+    "commission": 49.873,
+    "total": 199541.873,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "300059",
+    "type": "buy",
+    "price": 21.09,
+    "quantity": 9400,
+    "amount": 198246.0,
+    "commission": 49.5615,
+    "total": 198295.5615,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "601318",
+    "type": "buy",
+    "price": 62.27,
+    "quantity": 3200,
+    "amount": 199264.0,
+    "commission": 49.816,
+    "total": 199313.816,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "600009",
+    "type": "buy",
+    "price": 29.47,
+    "quantity": 6700,
+    "amount": 197449.0,
+    "commission": 49.36225,
+    "total": 197498.36225,
+    "comment": "建仓-Top20"
+  },
+  {
+    "time": "2026-03-06 13:07:30",
+    "symbol": "300124",
+    "type": "buy",
+    "price": 70.39,
+    "quantity": 2800,
+    "amount": 197092.0,
+    "commission": 49.273,
+    "total": 197141.273,
+    "comment": "建仓-Top20"
+  }
+]

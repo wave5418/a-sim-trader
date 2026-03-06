@@ -1,0 +1,24 @@
+{
+  "account_id": "portfolio_1",
+  "name": "仓位1-预设持股",
+  "initial_capital": 10531,
+  "positions": {
+    "002230": {
+      "quantity": 100,
+      "avg_price": 52.36,
+      "total_cost": 5241
+    },
+    "600009": {
+      "quantity": 100,
+      "avg_price": 29.45,
+      "total_cost": 2950
+    },
+    "300088": {
+      "quantity": 100,
+      "avg_price": 6.79,
+      "total_cost": 679.0
+    }
+  },
+  "cash": 321.0,
+  "description": "预设持仓：科大讯飞100股+上海机场100股"
+}
